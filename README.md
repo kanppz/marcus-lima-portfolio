@@ -7,6 +7,7 @@ Personal website focused on IT operations, infrastructure and application suppor
 - `index.html`: overview
 - `about.html`: profile and working principles
 - `expertise.html`: technical expertise and troubleshooting method
+- `career.html`: professional timeline and education
 - `contact.html`: professional links
 
 ## Visual identity
@@ -15,7 +16,7 @@ Mineral Blue uses midnight navy, muted blue accents and porcelain light surfaces
 
 ## Styles
 
-`assets/css/main.css` imports six focused modules:
+`assets/css/main.css` imports seven focused modules:
 
 - `tokens.css`: colors, theme variables, typography and spacing
 - `base.css`: reset, typography, media and accessibility defaults
@@ -23,6 +24,7 @@ Mineral Blue uses midnight navy, muted blue accents and porcelain light surfaces
 - `components.css`: buttons, cards, filters and reusable elements
 - `pages.css`: page-specific layouts and responsive illustrations
 - `motion.css`: animation, reduced motion and print styles
+- `career.css`: timeline and career cards
 
 ## Scripts
 
@@ -31,11 +33,11 @@ Mineral Blue uses midnight navy, muted blue accents and porcelain light surfaces
 - `components.js`: reusable skill cards, filters and structured content rendering
 - `main.js`: interaction and application initialization
 
-Pages use semantic static HTML and shared assets. No build step is required.
+Pages use Jekyll layouts and includes. `_layouts/default.html` composes `_includes/head.html`, `header.html` and `footer.html`. Each page contains its own content and front matter. GitHub Pages builds the final static HTML.
 
 ## Development
 
-Run `python -m http.server 8000` in the repository root and open `http://localhost:8000`.
+Use a GitHub Pages-compatible Jekyll environment to preview locally (`bundle exec jekyll serve` after installing the github-pages gem in a local Gemfile). A plain HTTP server does not render Liquid includes.
 
 ## Deployment
 
@@ -43,8 +45,8 @@ GitHub Pages serves `main` from the repository root.
 
 ## Review checklist
 
-Check all four pages in both languages and themes, mobile navigation, persistent preferences, keyboard focus, reduced motion, illustration sizing and sharing.
+Check all five pages in both languages and themes, mobile navigation, persistent preferences, keyboard focus, reduced motion, illustration sizing and sharing.
 
 ## Roadmap
 
-Confirm professional history and education, add approved résumé files, and introduce personal project demonstrations when ready.
+Expand professional history with confirmed details, add approved résumé files, and introduce personal project demonstrations when ready.

@@ -9,6 +9,10 @@ let filter = -1;
 const toggle = select('#language');
 const menu = select('#menu');
 const nav = select('#nav');
+const systemTheme = matchMedia('(prefers-color-scheme: light)');
+systemTheme.addEventListener('change', event => {
+  if (!read('portfolio-theme', '')) { theme = event.matches ? 'light' : 'dark'; applyTheme(); }
+});
 
 function element(tag, value, className) {
   const node = document.createElement(tag);
@@ -56,7 +60,12 @@ function renderStack(id, rows) {
 }
 function applyTheme() {
   document.documentElement.dataset.theme = theme;
-  select('#theme').textContent = theme === 'dark' ? '☀' : '☾';
+  const control = select('#theme');
+  const label = theme === 'dark' ? content[language].themeLight : content[language].themeDark;
+  control.textContent = theme === 'dark' ? '☀' : '☾';
+  control.setAttribute('aria-label', label);
+  control.title = label;
+  document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#101412' : '#f8f7f2';
 }
 function render() {
   const copy = content[language];
@@ -67,8 +76,10 @@ function render() {
   });
   toggle.textContent = language === 'pt' ? 'EN' : 'PT';
   toggle.setAttribute('aria-label', language === 'pt' ? 'Switch to English' : 'Mudar para português');
-  select('#theme').setAttribute('aria-label', copy.theme);
-  select('#theme').title = copy.theme;
+  applyTheme();
+  document.title = copy.titles[document.body.dataset.page] + ' | Marcus Lima';
+  document.querySelector('meta[name="description"]').content = copy.description;
+  select('#filters')?.setAttribute('aria-label', copy.filterLabel);
   menu.setAttribute('aria-label', copy.menu);
   nav.setAttribute('aria-label', language === 'pt' ? 'Principal' : 'Main navigation');
   select('.skip').textContent = language === 'pt' ? 'Ir para conteúdo' : 'Skip to content';
@@ -83,6 +94,7 @@ select('#theme').addEventListener('click', () => { theme = theme === 'dark' ? 'l
 function closeMenu() { nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); }
 menu.addEventListener('click', () => { const open = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', String(open)); });
 document.addEventListener('keydown', event => { if (event.key === 'Escape' && nav.classList.contains('open')) { closeMenu(); menu.focus(); } });
+matchMedia('(min-width: 851px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
 nav.querySelectorAll('a').forEach(link => {
   const page = document.body.dataset.page;
   if (link.getAttribute('href') === (page === 'home' ? 'index' : page) + '.html') link.setAttribute('aria-current', 'page');
@@ -106,6 +118,7 @@ if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: re
   }), {threshold:0.08});
   document.querySelectorAll('.reveal').forEach(node => observer.observe(node));
 }
-applyTheme();
 render();
+document.documentElement.classList.add('js');
 progress();
+

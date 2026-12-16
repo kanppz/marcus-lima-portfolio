@@ -1,3 +1,4 @@
+import { renderExplorer } from './explorer.js';
 import { content } from './content.js';
 import { renderSkills, renderFilters, renderStack } from './components.js';
 
@@ -41,6 +42,7 @@ function render() {
   nav.setAttribute('aria-label', language === 'pt' ? 'Principal' : 'Main navigation');
   select('.skip').textContent = language === 'pt' ? 'Ir para conteúdo' : 'Skip to content';
   if (select('#copy-status')) select('#copy-status').textContent = '';
+  renderExplorer(language);
   renderSkills(copy, filter);
   renderFilters(copy, filter, next => { filter = next; renderSkills(copy, filter); });
   renderStack('#principles', copy.principles);

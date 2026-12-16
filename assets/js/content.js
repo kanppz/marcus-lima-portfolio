@@ -48,3 +48,25 @@ Object.assign(content.en, {
   principles:[['Understand before acting','Investigate context, symptoms and impact before making changes.'],['Protect operations','Consider risks, backups and continuity before changing production systems.'],['Learn from incidents','Document the issue and turn investigation into knowledge.']],
   steps:[['01 — Identify','Understand symptoms and determine impact.'],['02 — Investigate','Analyze logs, services, connectivity and data.'],['03 — Resolve','Apply a correction proportionate to risk.'],['04 — Validate','Confirm functionality and document results.']]
 });
+Object.assign(content.pt, {
+  profileLabel:'01 / PERFIL', expertiseLabel:'02 / COMPETÊNCIAS',
+  contactLabel:'03 / CONTATO', methodLabel:'02.1 / MÉTODO',
+  networkLabel:'01 / CONEXÕES', codeLabel:'02 / CÓDIGO',
+  systemsLabel:'ML / SISTEMAS', operationsLabel:'OPERAÇÕES', source:'Código-fonte ↗',
+  themeLight:'Ativar tema claro', themeDark:'Ativar tema escuro',
+  filterLabel:'Filtrar competências', description:'Marcus Lima — operações de TI, infraestrutura e sustentação de aplicações.',
+  titles:{home:'Operações de TI',about:'Sobre',expertise:'Competências',contact:'Contato'}
+});
+Object.assign(content.en, {
+  profileLabel:'01 / PROFILE', expertiseLabel:'02 / EXPERTISE',
+  contactLabel:'03 / CONTACT', methodLabel:'02.1 / METHOD',
+  networkLabel:'01 / NETWORK', codeLabel:'02 / CODE',
+  systemsLabel:'ML / SYSTEMS', operationsLabel:'OPERATIONS', source:'Source code ↗',
+  themeLight:'Switch to light theme', themeDark:'Switch to dark theme',
+  filterLabel:'Filter expertise', description:'Marcus Lima — IT operations, infrastructure and application support.',
+  titles:{home:'IT Operations',about:'About',expertise:'Expertise',contact:'Contact'}
+});
+content.pt.skills.forEach((skill, i) => {
+  skill[0] = ['01 / SISTEMAS', '02 / DADOS', '03 / OPERAÇÕES', '04 / AUTOMAÇÃO'][i];
+});
+content.pt.learningText = 'Operações em nuvem · NOC · Redes · Automação assistida por IA';

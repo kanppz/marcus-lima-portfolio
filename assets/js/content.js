@@ -70,3 +70,64 @@ content.pt.skills.forEach((skill, i) => {
   skill[0] = ['01 / SISTEMAS', '02 / DADOS', '03 / OPERAÇÕES', '04 / AUTOMAÇÃO'][i];
 });
 content.pt.learningText = 'Operações em nuvem · NOC · Redes · Automação assistida por IA';
+
+Object.assign(content.pt, {
+  "navCareer": "Trajetória",
+  "careerLabel": "04 / TRAJETÓRIA",
+  "careerTitle": "Minha trajetória.",
+  "careerIntro": "Da gestão de operações de TI à engenharia de software.",
+  "experienceTitle": "Experiência profissional",
+  "microworkPeriod": "Jun 2024 — atual",
+  "microworkRole": "Analista de Suporte Técnico",
+  "microworkSummary": "Sustentação de sistemas críticos, investigação de incidentes e implantação de soluções de automação comercial.",
+  "responsibilities": "Principais responsabilidades",
+  "micro1": "Atendimento N1–N3, análise de logs e serviços Windows.",
+  "micro2": "Diagnóstico SQL Server, consultas, validação, backups e recuperação.",
+  "micro3": "Implantação e suporte a Colibri, DigiSat, Hiper e Datahex.",
+  "micro4": "Ferramentas internas, automações e comunicação técnica com clientes.",
+  "armyPeriod": "Mar 2017 — fev 2024",
+  "armyRole": "Gestor de TI / Cabo",
+  "armyOrg": "Exército Brasileiro",
+  "armySummary": "Sete anos de trajetória militar, com gestão da seção de TI e foco na continuidade operacional.",
+  "army1": "Suporte institucional e manutenção de equipamentos, redes e servidores.",
+  "army2": "Referência técnica em operações e resposta a incidentes.",
+  "army3": "Coordenação de rotinas de suporte e definição de prioridades.",
+  "educationTitle": "Formação",
+  "educationStatus": "Bacharelado · Em andamento",
+  "educationCourse": "Engenharia de Software",
+  "initiativeTitle": "Além do suporte",
+  "initiativeText": "Também desenvolvo ferramentas internas e exploro soluções de software para problemas de negócio, com interesse em automação, interfaces, integração de dados e regras de negócio.",
+  "careerLink": "Explore minha trajetória ↗",
+  "careerPreview": "Desde 2017, minha trajetória reúne operações de TI, infraestrutura, sustentação de aplicações e desenvolvimento de ferramentas."
+});
+Object.assign(content.en, {
+  "navCareer": "Career",
+  "careerLabel": "04 / CAREER",
+  "careerTitle": "My career journey.",
+  "careerIntro": "From IT operations management to software engineering.",
+  "experienceTitle": "Professional experience",
+  "microworkPeriod": "Jun 2024 — Present",
+  "microworkRole": "Technical Support Analyst",
+  "microworkSummary": "Business-critical application support, incident investigation and deployment of retail automation solutions.",
+  "responsibilities": "Key responsibilities",
+  "micro1": "L1–L3 support, log analysis and Windows service troubleshooting.",
+  "micro2": "SQL Server diagnostics, queries, validation, backups and recovery.",
+  "micro3": "Deployment and support of Colibri, DigiSat, Hiper and Datahex.",
+  "micro4": "Internal tools, automation and technical communication with customers.",
+  "armyPeriod": "Mar 2017 — Feb 2024",
+  "armyRole": "IT Operations / Corporal",
+  "armyOrg": "Brazilian Army",
+  "armySummary": "Seven years of military service, managing IT section operations with a focus on service continuity.",
+  "army1": "Institutional support and maintenance of equipment, networks and servers.",
+  "army2": "Technical point of reference during operations and incident response.",
+  "army3": "Coordination of support routines and prioritization.",
+  "educationTitle": "Education",
+  "educationStatus": "Bachelor’s degree · In progress",
+  "educationCourse": "Software Engineering",
+  "initiativeTitle": "Beyond support",
+  "initiativeText": "I also build internal tools and explore software solutions for business problems, with an interest in automation, interfaces, data integration and business logic.",
+  "careerLink": "Explore my career ↗",
+  "careerPreview": "Since 2017, my background has combined IT operations, infrastructure, application support and internal tool development."
+});
+content.pt.titles.career = 'Trajetória';
+content.en.titles.career = 'Career';

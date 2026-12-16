@@ -1,27 +1,45 @@
 # Marcus Lima — Portfolio
 
-Personal website about IT operations, infrastructure and application support.
+Personal website focused on IT operations, infrastructure and application support.
 
 ## Pages
 
-- `index.html` — introduction and overview
-- `about.html` — professional profile and working principles
-- `expertise.html` — filterable technical expertise and troubleshooting method
-- `contact.html` — professional links and portfolio sharing
+- `index.html`: overview
+- `about.html`: profile and working principles
+- `expertise.html`: technical expertise and troubleshooting method
+- `contact.html`: professional links
 
-## Architecture
+## Styles
 
-- `assets/css/main.css` — shared design system, responsive layout, themes and motion
-- `assets/js/content.js` — Portuguese and English copy
-- `assets/js/main.js` — UI behavior, preferences and content rendering
-- `assets/images/mark.svg` — site mark
+`assets/css/main.css` imports six focused modules:
 
-No build step or JavaScript framework is required. Serve locally with `python -m http.server 8000` and open `http://localhost:8000`.
+- `tokens.css`: colors, theme variables, typography and spacing
+- `base.css`: reset, typography, media and accessibility defaults
+- `layout.css`: shared navigation, sections, footer and breakpoints
+- `components.css`: buttons, cards, filters and reusable elements
+- `pages.css`: page-specific layouts and responsive illustrations
+- `motion.css`: animation, reduced motion and print styles
+
+## Scripts
+
+- `preferences.js`: early theme and language initialization
+- `content.js`: bilingual copy and page metadata
+- `main.js`: interaction and rendering
+
+Pages use semantic static HTML and shared assets. No build step is required.
+
+## Development
+
+Run `python -m http.server 8000` in the repository root and open `http://localhost:8000`.
 
 ## Deployment
 
-GitHub Pages serves `main` from `/ (root)`.
+GitHub Pages serves `main` from the repository root.
+
+## Review checklist
+
+Check all four pages in both languages and themes, mobile navigation, persistent preferences, keyboard focus, reduced motion, illustration sizing and sharing.
 
 ## Roadmap
 
-Confirm employment history and education, add approved résumé files, validate browser rendering and accessibility, and introduce personal project demos once ready.
+Confirm professional history and education, add approved résumé files, and introduce personal project demonstrations when ready.

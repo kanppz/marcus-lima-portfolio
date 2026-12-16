@@ -32,6 +32,10 @@ function render() {
     const value = copy[node.dataset.t];
     if (typeof value === 'string') node.textContent = value;
   });
+  document.querySelectorAll('[data-t-alt]').forEach(node => {
+    const value = copy[node.dataset.tAlt];
+    if (typeof value === 'string') node.alt = value;
+  });
   toggle.textContent = language === 'pt' ? 'EN' : 'PT';
   toggle.setAttribute('aria-label', language === 'pt' ? 'Switch to English' : 'Mudar para português');
   applyTheme();

@@ -25,8 +25,27 @@ page_id: central-fiscal
     <hr>
     <h2 data-t="projectStatusTitle">Estado do projeto</h2>
     <p data-t="fiscalStateText">O projeto continua em desenvolvimento. Há cenários sintéticos de verificação; a validação em ambiente Windows e o tratamento seguro das credenciais permanecem pontos importantes de evolução.</p>
-    <p class="project-note" data-t="fiscalPrivate">Código privado. Demonstração pública reservada para uma versão revisada, com dados fictícios.</p>
+    <p class="project-note" data-t="fiscalPrivate">Código privado. A amostra pública utiliza exclusivamente dados fictícios, sem conexão com banco de dados de clientes.</p>
   </aside>
+</section>
+<section class="section project-ui-section" id="interface">
+  <h2 data-t="fiscalInterfaceTitle">Interface em execução</h2>
+  <p class="muted" data-t="fiscalInterfaceBody">A tela de exportação permite selecionar o período, escolher emitentes e visualizar os totais antes de gerar XML, ZIP ou PDF.</p>
+  <figure class="project-ui-preview">
+      <a href="{{ '/assets/projects/central-fiscal/interface-demonstracao.webp' | relative_url }}" target="_blank" rel="noopener noreferrer">
+        <img src="{{ '/assets/projects/central-fiscal/interface-demonstracao.webp' | relative_url }}" width="1160" height="700" loading="lazy" alt="Captura real da Central Fiscal, com tela de exportação de XML, seleção de empresas fictícias e totais fiscais." data-t-alt="fiscalInterfaceAlt">
+      </a>
+      <figcaption><strong data-t="fiscalInterfaceTitle">Interface em execução</strong><p data-t="fiscalInterfaceNote">Captura da aplicação executada em ambiente de teste, com empresas e valores fictícios.</p><a class="arrow-link" href="{{ '/assets/projects/central-fiscal/interface-demonstracao.webp' | relative_url }}" target="_blank" rel="noopener noreferrer" data-t="fiscalInterfaceOpen">Ampliar captura ↗</a></figcaption>
+    </figure>
+</section>
+<section class="section project-detail-grid project-architecture" id="preview">
+  <div><h2 data-t="fiscalPreviewTitle">Prévia do relatório</h2><p data-t="fiscalPreviewBody">Exemplo real do relatório de movimento por emitente, produzido pelo módulo de geração de PDF da Central Fiscal. O conteúdo demonstra totais fiscais, formas de pagamento, conciliação e valores por CFOP.</p><div class="actions"><a class="primary" href="{{ '/assets/projects/central-fiscal/relatorio-demonstracao.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" data-t="fiscalPreviewButton">Abrir relatório PDF ↗</a></div></div>
+  <figure class="project-report-preview">
+      <a href="{{ '/assets/projects/central-fiscal/relatorio-demonstracao.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="PDF">
+        <img src="{{ '/assets/projects/central-fiscal/relatorio-demonstracao.webp' | relative_url }}" width="800" height="1130" loading="lazy" alt="Amostra do relatório de movimento por emitente gerado pela Central Fiscal" data-t-alt="fiscalReportImage">
+      </a>
+      <figcaption><strong data-t="fiscalPreviewTitle">Prévia do relatório</strong><p data-t="fiscalPreviewNote">Relatório PDF gerado pelo próprio sistema, com dados de teste fictícios.</p><a class="arrow-link" href="{{ '/assets/projects/central-fiscal/relatorio-demonstracao.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" data-t="fiscalPreviewButton">Abrir relatório PDF ↗</a></figcaption>
+    </figure>
 </section>
 <section class="section project-detail-grid project-architecture">
   <div>

@@ -7,25 +7,59 @@ page_id: projects
   <h1 data-t="projectsTitle">Projetos selecionados.</h1>
   <p class="lead" data-t="projectsIntro">Uma seleção de projetos que desenvolvi, com foco em automação, dados e aplicações web.</p>
 </section>
-<section class="section project-gallery" aria-label="Portfolio">
-  <article class="project-card project-tile" id="central-fiscal">
-    <div class="project-cover project-cover-fiscal" aria-hidden="true"><div class="project-cover-label"><span data-t="fiscalVisualLabel">Fluxo fiscal</span></div><div class="project-cover-flow"><span class="project-cover-node" data-t="fiscalInput">Dados fiscais</span><span class="project-cover-arrow">→</span><span class="project-cover-node" data-t="fiscalProcessing">Conferência</span><span class="project-cover-arrow">→</span><span class="project-cover-node" data-t="fiscalOutput">Relatórios</span></div></div>
+
+<section class="section project-list" aria-labelledby="featured-projects">
+  <h2 id="featured-projects" class="project-section-title" data-t="featuredProjects">Trabalhos em destaque</h2>
+
+  <article class="project-card project-featured" id="central-fiscal">
     <div class="project-body">
-      <div class="project-meta"><span class="project-category" data-t="fiscalCategory">Aplicação desktop · Automação fiscal</span><span class="project-status" data-t="fiscalStatus">Em evolução</span></div>
-      <h2>Central Fiscal</h2>
-      <p class="project-description" data-t="fiscalSummary">Aplicação Windows para conferir XMLs fiscais, consultar o SQL Server e gerar relatórios de NF-e e NFC-e.</p>
-      <ul class="project-stack" aria-label="Stack"><li>Python</li><li>CustomTkinter</li><li>SQL Server</li></ul>
-      <div class="actions project-actions"><a class="primary" href="{{ '/projects/central-fiscal.html' | relative_url }}" data-t="projectDetails">Conhecer projeto ↗</a></div>
+      <div class="project-meta">
+        <span class="project-category" data-t="fiscalCategory">Aplicação desktop · Automação fiscal</span>
+        <span class="project-status"><span class="dot" aria-hidden="true"></span><span data-t="fiscalStatus">Em evolução</span></span>
+      </div>
+      <h3>Central Fiscal</h3>
+      <p class="project-description" data-t="fiscalDescription">Uma ferramenta Windows criada para simplificar a conferência de documentos fiscais, reduzir trabalho manual e organizar relatórios de NF-e e NFC-e.</p>
+      <h4 data-t="projectProblem">O problema</h4>
+      <p data-t="fiscalProblem">Consolidar informações de banco de dados e lotes de XMLs, separando situações fiscais e mantendo consistência nos valores apresentados.</p>
+      <h4 data-t="projectSolution">A solução</h4>
+      <ul class="project-features">
+        <li data-t="fiscalFeature1">Consultas ao SQL Server e conferência de XMLs locais, incluindo arquivos ZIP.</li>
+        <li data-t="fiscalFeature2">Apuração de emissões, cancelamentos, inutilizações e movimento fiscal.</li>
+        <li data-t="fiscalFeature3">Exportação de XMLs e relatórios em PDF e Excel.</li>
+        <li data-t="fiscalFeature4">Interface desktop, histórico de operações e cenários de teste sintéticos.</li>
+      </ul>
+      <ul class="project-stack" aria-label="Stack">
+        <li>Python</li><li>CustomTkinter</li><li>SQL Server</li><li>ODBC</li><li>ReportLab</li><li>XlsxWriter</li>
+      </ul>
+      <div class="actions project-actions"><a class="primary" href="{{ '/projects/central-fiscal.html' | relative_url }}" data-t="projectDetails">Conhecer projeto ↗</a><a class="secondary" href="{{ '/assets/projects/central-fiscal/relatorio-demonstracao.pdf' | relative_url }}" target="_blank" rel="noopener noreferrer" data-t="fiscalPreviewButton">Abrir relatório PDF ↗</a></div><p class="project-note" data-t="fiscalPrivate">Código privado. A amostra pública utiliza exclusivamente dados fictícios, sem conexão com banco de dados de clientes.</p>
     </div>
+    <figure class="project-ui-preview">
+      <a href="{{ '/assets/projects/central-fiscal/interface-demonstracao.webp' | relative_url }}" target="_blank" rel="noopener noreferrer">
+        <img src="{{ '/assets/projects/central-fiscal/interface-demonstracao.webp' | relative_url }}" width="1160" height="700" loading="lazy" alt="Captura real da Central Fiscal, com tela de exportação de XML, seleção de empresas fictícias e totais fiscais." data-t-alt="fiscalInterfaceAlt">
+      </a>
+      <figcaption><strong data-t="fiscalInterfaceTitle">Interface em execução</strong><p data-t="fiscalInterfaceNote">Captura da aplicação executada em ambiente de teste, com empresas e valores fictícios.</p><a class="arrow-link" href="{{ '/assets/projects/central-fiscal/interface-demonstracao.webp' | relative_url }}" target="_blank" rel="noopener noreferrer" data-t="fiscalInterfaceOpen">Ampliar captura ↗</a></figcaption>
+    </figure>
   </article>
-  <article class="project-card project-tile" id="rede-solidaria">
-    <div class="project-cover project-cover-web" aria-hidden="true"><div class="project-cover-label"><span data-t="redeVisualLabel">Estrutura web</span></div><div class="project-cover-flow"><span class="project-cover-node" data-t="redeEntry">Navegação</span><span class="project-cover-arrow">→</span><span class="project-cover-node" data-t="redeModules">Módulos JS</span><span class="project-cover-arrow">→</span><span class="project-cover-node" data-t="redeOutput">Interface</span></div></div>
+
+  <article class="project-card" id="rede-solidaria">
     <div class="project-body">
-      <div class="project-meta"><span class="project-category" data-t="redeCategory">Aplicação web · Projeto acadêmico</span><span class="project-status" data-t="redeStatus">Código público</span></div>
-      <h2>Rede Solidária</h2>
-      <p class="project-description" data-t="redeSummary">Aplicação web de uma organização fictícia, com navegação dinâmica, persistência local e publicação automatizada.</p>
-      <ul class="project-stack" aria-label="Stack"><li>JavaScript</li><li>HTML5</li><li>CSS3</li><li>GitHub Actions</li></ul>
-      <div class="actions project-actions"><a class="primary" href="{{ '/projects/rede-solidaria.html' | relative_url }}" data-t="projectDetails">Conhecer projeto ↗</a><a class="secondary" href="https://github.com/kanppz/projeto-4-rede-solidaria" target="_blank" rel="noopener noreferrer" data-t="projectSource">Ver repositório ↗</a></div>
+      <div class="project-meta">
+        <span class="project-category" data-t="redeCategory">Aplicação web · Projeto acadêmico</span>
+        <span class="project-status" data-t="redeStatus">Código público</span>
+      </div>
+      <h3>Rede Solidária</h3>
+      <p class="project-description" data-t="redeDescription">SPA de uma organização fictícia, com navegação dinâmica e uma estrutura de desenvolvimento que vai além de páginas estáticas.</p>
+      <ul class="project-features">
+        <li data-t="redeFeature1">Roteamento no cliente, módulos JavaScript e persistência local de interesses.</li>
+        <li data-t="redeFeature2">Validação de formulários, layout responsivo e recursos de acessibilidade.</li>
+        <li data-t="redeFeature3">Build automatizado, verificações de contraste e pipeline de publicação.</li>
+      </ul>
+      <ul class="project-stack" aria-label="Stack"><li>HTML5</li><li>CSS3</li><li>JavaScript ES Modules</li><li>esbuild</li><li>GitHub Actions</li></ul>
+      <div class="actions project-actions">
+        <a class="primary" href="https://github.com/kanppz/projeto-4-rede-solidaria" target="_blank" rel="noopener noreferrer" data-t="projectSource">Ver repositório ↗</a>
+        <a class="secondary" href="https://kanppz.github.io/projeto-4-rede-solidaria/" target="_blank" rel="noopener noreferrer" data-t="projectDemo">Abrir projeto ↗</a>
+        <a class="secondary" href="{{ '/projects/rede-solidaria.html' | relative_url }}" data-t="projectDetails">Conhecer projeto ↗</a>
+      </div>
     </div>
   </article>
 </section>

@@ -13,8 +13,8 @@ const profileContent = {
     "skillsTitle": "Competências técnicas",
     "learningLabel": "O que estou estudando",
     "learningText": "Operações em nuvem · NOC · SDN · Monitoramento",
-    "contactTitle": "Vamos conversar.",
-    "contactText": "Estou aberto a oportunidades em TI, conexões profissionais e troca de experiências.",
+    "contactTitle": "Vamos trocar ideias.",
+    "contactText": "Um espaço para conversas sobre tecnologia, projetos e experiências de quem vive a área na prática.",
     "skills": [
       [
         "01 / SISTEMAS",
@@ -43,8 +43,8 @@ const profileContent = {
     "expertiseIntro": "Conhecimentos aplicados ao diagnóstico, à sustentação de ambientes e à construção de ferramentas.",
     "method": "Do incidente à solução.",
     "readMore": "Conheça minha trajetória ↗",
-    "linkedinText": "Conecte-se comigo profissionalmente.",
-    "githubText": "Explore meus repositórios públicos.",
+    "linkedinText": "Minha trajetória profissional, experiências e conversas sobre tecnologia.",
+    "githubText": "Código, projetos pessoais e novas ideias em desenvolvimento.",
     "copyLink": "Copiar link do portfólio",
     "copied": "Link copiado.",
     "copyFailed": "Não foi possível copiar. Use o endereço da página.",
@@ -194,7 +194,12 @@ const profileContent = {
       "contact": "Conecte-se com Marcus Lima pelo LinkedIn ou GitHub.",
       "central-fiscal": "Central Fiscal: aplicação desktop, captura da interface e exemplo real de relatório com dados fictícios.",
       "rede-solidaria": "Rede Solidária: aplicação web acadêmica, arquitetura modular e publicação automatizada."
-    }
+    },
+    "contactHomeTitle": "Tecnologia também é troca.",
+    "contactHomeText": "Gosto de compartilhar aprendizados, discutir soluções e conhecer outras formas de pensar sobre tecnologia.",
+    "contactLinkedin": "Conectar pelo LinkedIn",
+    "contactChannels": "Outros canais",
+    "contactLinkAction": "Acessar perfil"
   },
   "en": {
     "navAbout": "About",
@@ -208,8 +213,8 @@ const profileContent = {
     "skillsTitle": "Technical skills",
     "learningLabel": "What I am studying",
     "learningText": "Cloud operations · NOC · SDN · Monitoring",
-    "contactTitle": "Let’s connect.",
-    "contactText": "Open to IT opportunities, professional connections and exchanging experiences.",
+    "contactTitle": "Let’s exchange ideas.",
+    "contactText": "A space for conversations about technology, projects and experiences from people working in the field.",
     "skills": [
       [
         "01 / SYSTEMS",
@@ -238,8 +243,8 @@ const profileContent = {
     "expertiseIntro": "Skills applied to diagnostics, environment support and tool development.",
     "method": "From incident to resolution.",
     "readMore": "Explore my background ↗",
-    "linkedinText": "Connect with me professionally.",
-    "githubText": "Explore my public repositories.",
+    "linkedinText": "My professional background, experiences and conversations about technology.",
+    "githubText": "Code, personal projects and new ideas in development.",
     "copyLink": "Copy portfolio link",
     "copied": "Link copied.",
     "copyFailed": "Unable to copy. Use the page address.",
@@ -389,7 +394,12 @@ const profileContent = {
       "contact": "Connect with Marcus Lima through LinkedIn or GitHub.",
       "central-fiscal": "Central Fiscal: desktop application, actual interface capture and sample report with fictional data.",
       "rede-solidaria": "Rede Solidária: academic web application, modular architecture and automated deployment."
-    }
+    },
+    "contactHomeTitle": "Technology is about sharing, too.",
+    "contactHomeText": "I enjoy sharing what I learn, discussing solutions and exploring different perspectives on technology.",
+    "contactLinkedin": "Connect on LinkedIn",
+    "contactChannels": "Other channels",
+    "contactLinkAction": "View profile"
   }
 };
 

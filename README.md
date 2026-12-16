@@ -8,6 +8,7 @@ Personal website focused on IT operations, infrastructure and application suppor
 - `about.html`: profile and working principles
 - `expertise.html`: technical expertise and troubleshooting method
 - `career.html`: professional timeline and education
+- `cases.html`: anonymized technical case studies, including outcomes and limitations
 - `contact.html`: professional links
 
 ## Visual identity
@@ -16,7 +17,7 @@ Mineral Blue uses midnight navy, muted blue accents and porcelain light surfaces
 
 ## Styles
 
-`assets/css/main.css` imports seven focused modules:
+`assets/css/main.css` imports eight focused modules:
 
 - `tokens.css`: colors, theme variables, typography and spacing
 - `base.css`: reset, typography, media and accessibility defaults
@@ -25,12 +26,14 @@ Mineral Blue uses midnight navy, muted blue accents and porcelain light surfaces
 - `pages.css`: page-specific layouts and responsive illustrations
 - `motion.css`: animation, reduced motion and print styles
 - `career.css`: timeline and career cards
+- `portfolio.css`: professional pillars, case studies and responsive explorer
 
 ## Scripts
 
 - `preferences.js`: early theme and language initialization
 - `content.js`: bilingual copy and page metadata
 - `components.js`: reusable skill cards, filters and structured content rendering
+- `explorer.js`: bilingual skills explorer and evidence links
 - `main.js`: interaction and application initialization
 
 Pages use Jekyll layouts and includes. `_layouts/default.html` composes `_includes/head.html`, `header.html` and `footer.html`. Each page contains its own content and front matter. GitHub Pages builds the final static HTML.
@@ -45,7 +48,7 @@ GitHub Pages serves `main` from the repository root.
 
 ## Review checklist
 
-Check all five pages in both languages and themes, mobile navigation, persistent preferences, keyboard focus, reduced motion, illustration sizing and sharing.
+Check all six pages in both languages and themes, mobile navigation, persistent preferences, keyboard focus, reduced motion, illustration sizing and sharing.
 
 ## Roadmap
 

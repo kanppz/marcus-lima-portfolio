@@ -1,0 +1,14 @@
+.visual svg { animation: orbit 48s linear infinite; }
+@keyframes orbit { to { transform: rotate(360deg); } }
+.motion .reveal { opacity: 0; transform: translateY(14px); transition: opacity .45s ease, transform .45s ease; }
+.motion .reveal.visible, .motion .reveal:focus-within { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .motion .reveal { opacity: 1; transform: none; }
+}
+@media print {
+  .top, .footer button, .visual, .actions { display: none; }
+  body { background: white; color: black; }
+  .shell { width: 100%; }
+  .motion .reveal { opacity: 1; transform: none; }
+}

@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="pt-BR">
+  {% include head.html %}
+  <body data-page="{{ page.page_id }}">
+    <a class="skip" href="#main">Ir para conteúdo</a>
+    {% include header.html %}
+    <main id="main" class="shell">
+      {{ content }}
+    </main>
+    {% include footer.html %}
+  </body>
+</html>

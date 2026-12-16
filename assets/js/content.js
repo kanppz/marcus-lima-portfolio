@@ -36,3 +36,15 @@ export const content = {
     ]
   }
 };
+Object.assign(content.pt, {
+  home:'Início', backTop:'Voltar ao topo ↑', approach:'Como trabalho', expertiseIntro:'Da infraestrutura à aplicação, com foco em continuidade operacional.', method:'Do incidente à solução.', readMore:'Conheça minha trajetória ↗', linkedinText:'Conecte-se comigo profissionalmente.', githubText:'Explore meus repositórios públicos.', copyLink:'Copiar link do portfólio', copied:'Link copiado.', copyFailed:'Não foi possível copiar. Use o endereço da página.', all:'Todas', details:'Ver aplicações práticas', theme:'Alternar tema', menu:'Menu',
+  examples:['Diagnóstico de serviços, configuração de sistemas e análise de conectividade.','Investigação de registros, recuperação de bancos e análise de integridade.','Análise de logs, identificação de falhas e recuperação de aplicações.','Experimentação com ferramentas de IA para apoiar rotinas de suporte.'],
+  principles:[['Entender antes de agir','Investigar o contexto, os sintomas e o impacto antes de aplicar alterações.'],['Preservar a operação','Considerar riscos, backups e continuidade antes de intervir em produção.'],['Aprender com o incidente','Documentar o problema e transformar a investigação em conhecimento.']],
+  steps:[['01 — Identificar','Entender os sintomas e delimitar o impacto.'],['02 — Investigar','Analisar logs, serviços, conectividade e dados.'],['03 — Resolver','Aplicar uma correção proporcional ao risco.'],['04 — Validar','Confirmar o funcionamento e registrar o resultado.']]
+});
+Object.assign(content.en, {
+  home:'Home', backTop:'Back to top ↑', approach:'How I work', expertiseIntro:'From infrastructure to applications, focused on operational continuity.', method:'From incident to resolution.', readMore:'Explore my background ↗', linkedinText:'Connect with me professionally.', githubText:'Explore my public repositories.', copyLink:'Copy portfolio link', copied:'Link copied.', copyFailed:'Unable to copy. Use the page address.', all:'All', details:'See practical applications', theme:'Switch theme', menu:'Menu',
+  examples:['Service diagnostics, system configuration and connectivity analysis.','Record investigation, database recovery and integrity analysis.','Log analysis, fault identification and application recovery.','Exploring AI tools to support technical workflows.'],
+  principles:[['Understand before acting','Investigate context, symptoms and impact before making changes.'],['Protect operations','Consider risks, backups and continuity before changing production systems.'],['Learn from incidents','Document the issue and turn investigation into knowledge.']],
+  steps:[['01 — Identify','Understand symptoms and determine impact.'],['02 — Investigate','Analyze logs, services, connectivity and data.'],['03 — Resolve','Apply a correction proportionate to risk.'],['04 — Validate','Confirm functionality and document results.']]
+});

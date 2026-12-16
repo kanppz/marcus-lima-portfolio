@@ -1,0 +1,24 @@
+.shell { width: min(1120px, calc(100% - 2 * var(--gutter))); margin-inline: auto; }
+.top { position: sticky; top: 0; z-index: 10; background: var(--header); border-bottom: 1px solid var(--line); backdrop-filter: blur(16px); }
+.header { display: flex; align-items: center; flex-wrap: wrap; gap: 24px; min-height: 78px; padding-block: 12px; }
+.wordmark { margin-inline-end: auto; font-family: var(--font-display); font-weight: 800; font-size: 1.4rem; letter-spacing: -.06em; white-space: nowrap; }
+.wordmark span, h1 span { color: var(--accent); }
+nav { display: flex; gap: clamp(12px, 2vw, 28px); align-items: center; color: var(--muted); font-size: .9rem; }
+nav a { padding-block: 8px; }
+nav a:hover, nav a[aria-current="page"] { color: var(--fg); }
+nav a[aria-current="page"] { box-shadow: 0 2px var(--accent); }
+.controls { display: flex; gap: 8px; }
+.menu { display: none; }
+.progress { position: absolute; bottom: 0; left: 0; width: 0; height: 2px; background: var(--accent); }
+.section { padding-block: var(--section-space); border-bottom: 1px solid var(--line); }
+.split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: clamp(24px, 5vw, 60px); }
+.footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; color: var(--muted); font-size: .8rem; padding-block: 24px; }
+@media (max-width: 850px) {
+  .header { gap: 10px; }
+  .js .menu { display: inline-flex; }
+  nav { order: 4; width: 100%; flex-wrap: wrap; gap: 12px 20px; }
+  .js nav { display: none; flex-direction: column; align-items: stretch; padding-block: 8px; }
+  .js nav.open { display: flex; }
+}
+@media (max-width: 700px) { .split { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 360px) { .wordmark { font-size: 1.15rem; } .controls { gap: 4px; } .header { gap: 6px; } }

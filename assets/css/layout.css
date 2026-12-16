@@ -13,7 +13,7 @@ nav a[aria-current="page"] { box-shadow: 0 2px var(--accent); }
 .section { padding-block: var(--section-space); border-bottom: 1px solid var(--line); }
 .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: clamp(24px, 5vw, 60px); }
 .footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; color: var(--muted); font-size: .8rem; padding-block: 24px; }
-@media (max-width: 850px) {
+@media (max-width: 1000px) {
   .header { gap: 10px; }
   .js .menu { display: inline-flex; }
   nav { order: 4; width: 100%; flex-wrap: wrap; gap: 12px 20px; }

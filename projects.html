@@ -1,0 +1,70 @@
+---
+layout: default
+title: Projetos
+page_id: projects
+---
+<section class="page-head">
+  <h1 data-t="projectsTitle">Projetos selecionados.</h1>
+  <p class="lead" data-t="projectsIntro">Da automação de rotinas fiscais à engenharia de aplicações web: soluções que conectam tecnologia a necessidades reais.</p>
+</section>
+
+<section class="section project-list" aria-labelledby="featured-projects">
+  <h2 id="featured-projects" class="project-section-title" data-t="featuredProjects">Trabalhos em destaque</h2>
+
+  <article class="project-card project-featured" id="central-fiscal">
+    <div class="project-body">
+      <div class="project-meta">
+        <span class="project-category" data-t="fiscalCategory">Aplicação desktop · Automação fiscal</span>
+        <span class="project-status"><span class="dot" aria-hidden="true"></span><span data-t="fiscalStatus">Em evolução</span></span>
+      </div>
+      <h3>Central Fiscal</h3>
+      <p class="project-description" data-t="fiscalDescription">Uma ferramenta Windows criada para simplificar a conferência de documentos fiscais, reduzir trabalho manual e organizar relatórios de NF-e e NFC-e.</p>
+      <h4 data-t="projectProblem">O problema</h4>
+      <p data-t="fiscalProblem">Consolidar informações de banco de dados e lotes de XMLs, separando situações fiscais e mantendo consistência nos valores apresentados.</p>
+      <h4 data-t="projectSolution">A solução</h4>
+      <ul class="project-features">
+        <li data-t="fiscalFeature1">Consultas ao SQL Server e conferência de XMLs locais, incluindo arquivos ZIP.</li>
+        <li data-t="fiscalFeature2">Apuração de emissões, cancelamentos, inutilizações e movimento fiscal.</li>
+        <li data-t="fiscalFeature3">Exportação de XMLs e relatórios em PDF e Excel.</li>
+        <li data-t="fiscalFeature4">Interface desktop, histórico de operações e cenários de teste sintéticos.</li>
+      </ul>
+      <ul class="project-stack" aria-label="Stack">
+        <li>Python</li><li>CustomTkinter</li><li>SQL Server</li><li>ODBC</li><li>ReportLab</li><li>XlsxWriter</li>
+      </ul>
+      <p class="project-note" data-t="fiscalPrivate">Código privado. Demonstração pública reservada para uma versão revisada, com dados fictícios.</p>
+    </div>
+    <aside class="project-visual" aria-label="Central Fiscal">
+      <div class="project-visual-header"><span class="project-window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Central Fiscal</span></div>
+      <div class="project-flow">
+        <p class="project-caption" data-t="fiscalFlowLabel">Fluxo funcional</p>
+        <div class="project-flow-row"><span>SQL Server</span><span>XML / ZIP</span></div>
+        <div class="project-flow-arrow" aria-hidden="true">↓</div>
+        <div class="project-flow-node"><strong data-t="fiscalFlowProcess">Conferência e consolidação</strong><small data-t="fiscalFlowRules">Regras fiscais · cálculos · situações</small></div>
+        <div class="project-flow-arrow" aria-hidden="true">↓</div>
+        <div class="project-flow-row"><span>PDF / Excel</span><span data-t="fiscalFlowExport">Exportação XML</span></div>
+      </div>
+      <p class="project-visual-note" data-t="fiscalDiagramNote">Diagrama conceitual · não representa a interface real.</p>
+    </aside>
+  </article>
+
+  <article class="project-card" id="rede-solidaria">
+    <div class="project-body">
+      <div class="project-meta">
+        <span class="project-category" data-t="redeCategory">Aplicação web · Projeto acadêmico</span>
+        <span class="project-status" data-t="redeStatus">Código público</span>
+      </div>
+      <h3>Rede Solidária</h3>
+      <p class="project-description" data-t="redeDescription">SPA de uma organização fictícia, com navegação dinâmica e uma estrutura de desenvolvimento que vai além de páginas estáticas.</p>
+      <ul class="project-features">
+        <li data-t="redeFeature1">Roteamento no cliente, módulos JavaScript e persistência local de interesses.</li>
+        <li data-t="redeFeature2">Validação de formulários, layout responsivo e recursos de acessibilidade.</li>
+        <li data-t="redeFeature3">Build automatizado, verificações de contraste e pipeline de publicação.</li>
+      </ul>
+      <ul class="project-stack" aria-label="Stack"><li>HTML5</li><li>CSS3</li><li>JavaScript ES Modules</li><li>esbuild</li><li>GitHub Actions</li></ul>
+      <div class="actions project-actions">
+        <a class="primary" href="https://github.com/kanppz/projeto-4-rede-solidaria" target="_blank" rel="noopener noreferrer" data-t="projectSource">Ver repositório ↗</a>
+        <a class="secondary" href="https://kanppz.github.io/projeto-4-rede-solidaria/" target="_blank" rel="noopener noreferrer" data-t="projectDemo">Abrir projeto ↗</a>
+      </div>
+    </div>
+  </article>
+</section>

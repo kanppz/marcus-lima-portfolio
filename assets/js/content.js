@@ -1,3 +1,5 @@
+import { projectContent } from './project-content.js';
+
 export const content = {
   pt: {
     navAbout:'Sobre', navSkills:'Competências', navContact:'Contato',
@@ -218,3 +220,8 @@ Object.assign(content.en, {
 });
 content.pt.titles.cases = 'Casos técnicos';
 content.en.titles.cases = 'Case studies';
+
+for (const language of ['pt', 'en']) {
+  Object.assign(content[language], projectContent[language]);
+  content[language].titles.projects = projectContent[language].navProjects;
+}

@@ -9,6 +9,7 @@ Personal website focused on IT operations, infrastructure and application suppor
 - `expertise.html`: technical expertise and troubleshooting method
 - `career.html`: professional timeline and education
 - `cases.html`: anonymized technical case studies, including outcomes and limitations
+- `projects.html`: selected software projects and their technical context
 - `contact.html`: professional links
 
 ## Visual identity
@@ -17,7 +18,7 @@ Mineral Blue uses midnight navy, muted blue accents and porcelain light surfaces
 
 ## Styles
 
-`assets/css/main.css` imports eight focused modules:
+`assets/css/main.css` imports nine focused modules:
 
 - `tokens.css`: colors, theme variables, typography and spacing
 - `base.css`: reset, typography, media and accessibility defaults
@@ -27,11 +28,13 @@ Mineral Blue uses midnight navy, muted blue accents and porcelain light surfaces
 - `motion.css`: animation, reduced motion and print styles
 - `career.css`: timeline and career cards
 - `portfolio.css`: professional pillars, case studies and responsive explorer
+- `projects.css`: featured project cards and conceptual diagrams
 
 ## Scripts
 
 - `preferences.js`: early theme and language initialization
 - `content.js`: bilingual copy and page metadata
+- `project-content.js`: bilingual project descriptions and navigation
 - `components.js`: reusable skill cards, filters and structured content rendering
 - `explorer.js`: bilingual skills explorer and evidence links
 - `main.js`: interaction and application initialization
@@ -48,8 +51,8 @@ GitHub Pages serves `main` from the repository root.
 
 ## Review checklist
 
-Check all six pages in both languages and themes, mobile navigation, persistent preferences, keyboard focus, reduced motion, illustration sizing and sharing.
+Check all seven pages in both languages and themes, mobile navigation, persistent preferences, keyboard focus, reduced motion, illustration sizing and sharing.
 
 ## Roadmap
 
-Expand professional history with confirmed details, add approved résumé files, and introduce personal project demonstrations when ready.
+Expand professional history with confirmed details, add approved résumé files, and expand project demonstrations using approved, synthetic data..

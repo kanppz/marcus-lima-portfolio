@@ -53,7 +53,7 @@ select('#theme').addEventListener('click', () => { theme = theme === 'dark' ? 'l
 function closeMenu() { nav.classList.remove('open'); menu.setAttribute('aria-expanded', 'false'); }
 menu.addEventListener('click', () => { const open = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', String(open)); });
 document.addEventListener('keydown', event => { if (event.key === 'Escape' && nav.classList.contains('open')) { closeMenu(); menu.focus(); } });
-matchMedia('(min-width: 851px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
+matchMedia('(min-width: 1001px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
 nav.querySelectorAll('a').forEach(link => {
   const page = document.body.dataset.page;
   if (link.getAttribute('href') === (page === 'home' ? 'index' : page) + '.html') link.setAttribute('aria-current', 'page');

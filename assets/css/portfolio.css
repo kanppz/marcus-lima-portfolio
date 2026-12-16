@@ -16,6 +16,6 @@
 .explorer-controls button[aria-pressed="true"] { color: var(--on-accent); background: var(--accent); border-color: var(--accent); }
 .explorer-panel ul { padding-inline-start: 20px; margin-bottom: 0; }
 .explorer-panel li { margin-block: 8px; }
-@media (min-width: 851px) and (max-width: 1100px) { .header { gap: 12px; } nav { gap: 12px; font-size: .8rem; } }
+@media (min-width: 1001px) and (max-width: 1100px) { .header { gap: 12px; } nav { gap: 12px; font-size: .8rem; } }
 @media (max-width: 700px) { .pillar-grid, .case-grid, .explorer { grid-template-columns: minmax(0, 1fr); } .explorer-controls { flex-direction: row; flex-wrap: wrap; } .explorer-controls button { flex: 1 1 140px; } }
 @media (prefers-reduced-motion: reduce) { .pillar:hover { transform: none; } }

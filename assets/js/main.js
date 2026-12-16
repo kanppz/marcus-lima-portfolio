@@ -39,8 +39,9 @@ function render() {
   toggle.textContent = language === 'pt' ? 'EN' : 'PT';
   toggle.setAttribute('aria-label', language === 'pt' ? 'Switch to English' : 'Mudar para português');
   applyTheme();
-  document.title = copy.titles[document.body.dataset.page] + ' | Marcus Lima';
-  document.querySelector('meta[name="description"]').content = copy.description;
+  const page = document.body.dataset.page;
+  document.title = copy.titles[page] + ' | Marcus Lima';
+  document.querySelector('meta[name="description"]').content = copy.pageDescriptions[page] || copy.description;
   select('#filters')?.setAttribute('aria-label', copy.filterLabel);
   menu.setAttribute('aria-label', copy.menu);
   nav.setAttribute('aria-label', language === 'pt' ? 'Principal' : 'Main navigation');

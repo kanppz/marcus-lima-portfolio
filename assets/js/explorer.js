@@ -11,7 +11,7 @@ const topics = {
       "cases.html#case-1"
     ],
     [
-      "Infraestrutura e sistemas",
+      "Ambientes e conectividade",
       "Experiência profissional",
       [
         "Windows, Windows Server e Linux",
@@ -28,7 +28,7 @@ const topics = {
         "APIs REST, JSON, Postman e Git",
         "Supabase, Vercel e desenvolvimento assistido por IA"
       ],
-      "career.html"
+      "projects.html"
     ],
     [
       "Gestão e operações",
@@ -63,7 +63,7 @@ const topics = {
       "cases.html#case-1"
     ],
     [
-      "Infrastructure and systems",
+      "Environments and connectivity",
       "Professional experience",
       [
         "Windows, Windows Server and Linux",
@@ -80,7 +80,7 @@ const topics = {
         "REST APIs, JSON, Postman and Git",
         "Supabase, Vercel and AI-assisted development"
       ],
-      "career.html"
+      "projects.html"
     ],
     [
       "Management and operations",

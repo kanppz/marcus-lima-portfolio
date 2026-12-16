@@ -1,7 +1,21 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <meta name="description" content="Marcus Lima — IT Operations, infraestrutura e sustentação de aplicações.">
+    {% assign description = page.description | default: "Portfólio técnico de Marcus Lima: operações de TI, SQL Server, automação e projetos de software." %}
+    {% assign canonical = page.url | absolute_url %}
+    <meta name="description" content="{{ description | escape }}">
+    <link rel="canonical" href="{{ canonical }}">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Marcus Lima">
+    <meta property="og:title" content="{{ page.title | escape }} | Marcus Lima">
+    <meta property="og:description" content="{{ description | escape }}">
+    <meta property="og:url" content="{{ canonical }}">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:image" content="{{ '/assets/images/portfolio-share.jpg' | absolute_url }}">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Marcus Lima — Portfólio técnico, operações de TI, dados e software">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="theme-color" content="#0d1420">
     <title>{{ page.title | escape }} | Marcus Lima</title>
     <script src="{{ '/assets/js/preferences.js' | relative_url }}">

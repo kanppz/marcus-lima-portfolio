@@ -1,6 +1,6 @@
 # Marcus Lima — Portfolio
 
-Personal website focused on IT operations, infrastructure and application support.
+Technical portfolio focused on IT operations, data, software projects and troubleshooting.
 
 ## Pages
 
@@ -50,6 +50,10 @@ Central Fiscal's PDF and image preview in `assets/projects/central-fiscal/` are 
 ## Development
 
 Use a GitHub Pages-compatible Jekyll environment to preview locally (`bundle exec jekyll serve` after installing the github-pages gem in a local Gemfile). A plain HTTP server does not render Liquid includes.
+
+## Share metadata
+
+Each page has its own description and canonical URL. Open Graph metadata and the 1200 × 630 share image prepare the website for social previews.
 
 ## Deployment
 

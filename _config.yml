@@ -1,4 +1,6 @@
 title: Marcus Lima
+url: https://kanppz.github.io
+baseurl: /marcus-lima-portfolio
 markdown: kramdown
 exclude:
   - README.md

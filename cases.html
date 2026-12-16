@@ -1,0 +1,49 @@
+---
+layout: default
+title: Casos técnicos
+page_id: cases
+---
+<section class="page-head">
+  <span class="index">05 / CASE STUDIES</span>
+  <h1 data-t="casesTitle">Problemas reais. Decisões técnicas.</h1>
+  <p class="lead" data-t="casesIntro">Relatos anonimizados de investigações e intervenções em ambientes operacionais. O foco é a metodologia, não a exposição de clientes.</p>
+</section>
+<section class="section case-list">
+  <article class="case-study" id="case-1">
+    <header class="case-heading">
+      <span class="index">01 / SQL SERVER</span>
+      <h2 data-t="case1Title">Recuperação de banco de dados SQL Server</h2>
+    </header>
+    <div class="case-grid">
+      <div><h3 data-t="caseContext">Contexto</h3><p data-t="case1Context">Uma falha de integridade comprometeu a operação de um sistema comercial.</p></div>
+      <div><h3 data-t="caseInvestigation">Investigação</h3><p data-t="case1Investigation">Analisei erros de leitura de páginas e utilizei DBCC CHECKDB para investigar inconsistências.</p></div>
+      <div><h3 data-t="caseAction">Intervenção</h3><p data-t="case1Action">Restaurei uma cópia em um banco separado, comparei registros e conduzi a substituição controlada do banco operacional.</p></div>
+      <div><h3 data-t="caseOutcome">Resultado e limites</h3><p data-t="case1Outcome">O banco substituto ficou online. A comparação apontou divergências de registros; disponibilidade não equivale a recuperação integral dos dados.</p></div>
+    </div>
+  </article>
+  <article class="case-study" id="case-2">
+    <header class="case-heading">
+      <span class="index">02 / HTTP · SERVICES</span>
+      <h2 data-t="case2Title">Diagnóstico de indisponibilidade de serviço</h2>
+    </header>
+    <div class="case-grid">
+      <div><h3 data-t="caseContext">Contexto</h3><p data-t="case2Context">Um componente de aplicação apresentou falha de comunicação com um serviço local.</p></div>
+      <div><h3 data-t="caseInvestigation">Investigação</h3><p data-t="case2Investigation">Cruzei logs, estado de portas e processos, testando diretamente o endpoint de saúde.</p></div>
+      <div><h3 data-t="caseAction">Intervenção</h3><p data-t="case2Action">Validei a escuta do serviço e a resposta HTTP do endpoint, isolando a falha de conectividade inicial.</p></div>
+      <div><h3 data-t="caseOutcome">Resultado e limites</h3><p data-t="case2Outcome">O endpoint retornou HTTP 200 e estado Healthy na verificação. Isso confirmou a saúde naquele momento, não a estabilidade permanente.</p></div>
+    </div>
+  </article>
+  <article class="case-study" id="case-3">
+    <header class="case-heading">
+      <span class="index">03 / LINUX · WINDOWS</span>
+      <h2 data-t="case3Title">Investigação de falha de inicialização</h2>
+    </header>
+    <div class="case-grid">
+      <div><h3 data-t="caseContext">Contexto</h3><p data-t="case3Context">Um SSD com Windows inicializava em um equipamento, mas apresentava tela preta em outro.</p></div>
+      <div><h3 data-t="caseInvestigation">Investigação</h3><p data-t="case3Investigation">Comparei modos de firmware, tabela de partições, comportamento em máquinas diferentes e acesso aos dados por Linux.</p></div>
+      <div><h3 data-t="caseAction">Intervenção</h3><p data-t="case3Action">Isolei variáveis de hardware e configuração de boot, priorizando testes não destrutivos.</p></div>
+      <div><h3 data-t="caseOutcome">Resultado e limites</h3><p data-t="case3Outcome">Os dados estavam acessíveis e o sistema iniciou em outro equipamento. A causa definitiva no equipamento original não foi confirmada.</p></div>
+    </div>
+  </article>
+  <p class="muted" data-t="caseNotice">Os relatos omitem nomes de clientes, identificadores, credenciais e volumes operacionais.</p>
+</section>

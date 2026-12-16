@@ -1,0 +1,52 @@
+---
+layout: default
+title: Central Fiscal
+page_id: central-fiscal
+---
+<section class="page-head project-detail-head">
+  <a class="project-back" href="{{ '/projects.html' | relative_url }}" data-t="backProjects">← Todos os projetos</a>
+  <div class="project-meta"><span class="project-category" data-t="fiscalCategory">Aplicação desktop · Automação fiscal</span><span class="project-status" data-t="fiscalStatus">Em evolução</span></div>
+  <h1>Central Fiscal</h1>
+  <p class="lead" data-t="fiscalDescription">Uma ferramenta Windows criada para simplificar a conferência de documentos fiscais, reduzir trabalho manual e organizar relatórios de NF-e e NFC-e.</p>
+</section>
+<section class="section project-detail-grid">
+  <div>
+    <h2 data-t="projectOverview">Visão geral</h2>
+    <p data-t="fiscalOverview">A Central Fiscal surgiu da necessidade de organizar uma rotina de conferência que envolve documentos, consultas e cálculos. A proposta é reunir essas etapas em uma ferramenta desktop, com saídas adequadas para análise e exportação.</p>
+    <h3 data-t="projectProblem">O problema</h3>
+    <p data-t="fiscalProblem">Consolidar informações de banco de dados e lotes de XMLs, separando situações fiscais e mantendo consistência nos valores apresentados.</p>
+    <h3 data-t="projectFeatures">Funcionalidades</h3>
+    <ul class="project-features"><li data-t="fiscalFeature1">Consultas ao SQL Server e conferência de XMLs locais, incluindo arquivos ZIP.</li><li data-t="fiscalFeature2">Apuração de emissões, cancelamentos, inutilizações e movimento fiscal.</li><li data-t="fiscalFeature3">Exportação de XMLs e relatórios em PDF e Excel.</li><li data-t="fiscalFeature4">Interface desktop, histórico de operações e cenários de teste sintéticos.</li></ul>
+  </div>
+  <aside class="project-facts">
+    <h2 data-t="projectTechnology">Tecnologias</h2>
+    <ul class="project-stack" aria-label="Stack"><li>Python</li><li>CustomTkinter</li><li>SQL Server</li><li>ODBC</li><li>ReportLab</li><li>XlsxWriter</li></ul>
+    <p data-t="fiscalTechText">A interface utiliza CustomTkinter, a conexão com SQL Server utiliza ODBC e os relatórios são gerados com ReportLab e XlsxWriter.</p>
+    <hr>
+    <h2 data-t="projectStatusTitle">Estado do projeto</h2>
+    <p data-t="fiscalStateText">O projeto continua em desenvolvimento. Há cenários sintéticos de verificação; a validação em ambiente Windows e o tratamento seguro das credenciais permanecem pontos importantes de evolução.</p>
+    <p class="project-note" data-t="fiscalPrivate">Código privado. Demonstração pública reservada para uma versão revisada, com dados fictícios.</p>
+  </aside>
+</section>
+<section class="section project-detail-grid project-architecture">
+  <div>
+    <h2 data-t="projectArchitecture">Arquitetura e fluxo</h2>
+    <p data-t="fiscalArchitectureText">A aplicação recebe dados de consultas SQL e lotes de XMLs. A camada de processamento consolida as informações conforme as regras fiscais, e os módulos de exportação geram documentos e relatórios. A separação dessas responsabilidades facilita a evolução da ferramenta.</p>
+  </div>
+  <aside class="project-visual" aria-label="Central Fiscal">
+      <div class="project-visual-header"><span class="project-window-dots" aria-hidden="true"><i></i><i></i><i></i></span><span>Central Fiscal</span></div>
+      <div class="project-flow">
+        <p class="project-caption" data-t="fiscalFlowLabel">Fluxo funcional</p>
+        <div class="project-flow-row"><span>SQL Server</span><span>XML / ZIP</span></div>
+        <div class="project-flow-arrow" aria-hidden="true">↓</div>
+        <div class="project-flow-node"><strong data-t="fiscalFlowProcess">Conferência e consolidação</strong><small data-t="fiscalFlowRules">Regras fiscais · cálculos · situações</small></div>
+        <div class="project-flow-arrow" aria-hidden="true">↓</div>
+        <div class="project-flow-row"><span>PDF / Excel</span><span data-t="fiscalFlowExport">Exportação XML</span></div>
+      </div>
+      <p class="project-visual-note" data-t="fiscalDiagramNote">Diagrama conceitual · não representa a interface real.</p>
+    </aside>
+</section>
+<section class="section project-detail-footer">
+  <a class="secondary" href="{{ '/projects.html' | relative_url }}" data-t="backProjects">← Todos os projetos</a>
+  <a class="project-next" href="{{ '/projects/rede-solidaria.html' | relative_url }}"><span data-t="previousProject">Outro projeto</span><strong>Rede Solidária ↗</strong></a>
+</section>

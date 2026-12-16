@@ -1,0 +1,51 @@
+---
+layout: default
+title: Rede Solidária
+page_id: rede-solidaria
+---
+<section class="page-head project-detail-head">
+  <a class="project-back" href="{{ '/projects.html' | relative_url }}" data-t="backProjects">← Todos os projetos</a>
+  <div class="project-meta"><span class="project-category" data-t="redeCategory">Aplicação web · Projeto acadêmico</span><span class="project-status" data-t="redeStatus">Código público</span></div>
+  <h1>Rede Solidária</h1>
+  <p class="lead" data-t="redeDescription">SPA de uma organização fictícia, com navegação dinâmica e uma estrutura de desenvolvimento que vai além de páginas estáticas.</p>
+</section>
+<section class="section project-detail-grid">
+  <div>
+    <h2 data-t="projectOverview">Visão geral</h2>
+    <p data-t="redeOverview">A Rede Solidária foi desenvolvida como uma SPA acadêmica para apresentar iniciativas sociais de uma organização fictícia. O visitante pode navegar entre páginas, explorar iniciativas e registrar interesses localmente, sem envio de dados pessoais.</p>
+    <h3 data-t="projectProblem">O problema</h3>
+    <p data-t="redeProblem">Construir uma experiência web navegável e responsiva sem depender de um framework de execução, mantendo o código organizado e preparado para publicação.</p>
+    <h3 data-t="projectFeatures">Funcionalidades</h3>
+    <ul class="project-features"><li data-t="redeFeature1">Roteamento no cliente, módulos JavaScript e persistência local de interesses.</li><li data-t="redeFeature2">Validação de formulários, layout responsivo e recursos de acessibilidade.</li><li data-t="redeFeature3">Build automatizado, verificações de contraste e pipeline de publicação.</li></ul>
+  </div>
+  <aside class="project-facts">
+    <h2 data-t="projectTechnology">Tecnologias</h2>
+    <ul class="project-stack" aria-label="Stack"><li>HTML5</li><li>CSS3</li><li>JavaScript ES Modules</li><li>esbuild</li><li>GitHub Actions</li></ul>
+    <p data-t="redeTechText">HTML semântico, CSS responsivo e JavaScript puro são utilizados na aplicação. esbuild e GitHub Actions apoiam o processo de build e publicação.</p>
+    <hr>
+    <h2 data-t="projectStatusTitle">Estado do projeto</h2>
+    <p data-t="redeStateText">Código e demonstração públicos. O projeto possui verificações de build e contraste; não há certificação completa WCAG nem suíte automatizada de testes de comportamento.</p>
+    <div class="actions project-actions"><a class="primary" href="https://github.com/kanppz/projeto-4-rede-solidaria" target="_blank" rel="noopener noreferrer" data-t="projectSource">Ver repositório ↗</a><a class="secondary" href="https://kanppz.github.io/projeto-4-rede-solidaria/" target="_blank" rel="noopener noreferrer" data-t="projectDemo">Abrir projeto ↗</a></div>
+  </aside>
+</section>
+<section class="section project-detail-grid project-architecture">
+  <div>
+    <h2 data-t="projectArchitecture">Arquitetura e fluxo</h2>
+    <p data-t="redeArchitectureText">A aplicação separa o roteamento, os templates, os eventos, os dados dos projetos e a persistência em módulos JavaScript. O processo de build minifica os arquivos e automatiza a publicação no GitHub Pages.</p>
+  </div>
+  <aside class="project-visual" aria-label="Rede Solidária">
+  <div class="project-visual-header"><span>Rede Solidária</span></div>
+  <div class="project-flow">
+    <div class="project-flow-node"><strong data-t="redeFlowInput">Navegação e formulários</strong></div>
+    <div class="project-flow-arrow" aria-hidden="true">↓</div>
+    <div class="project-flow-node"><strong data-t="redeFlowProcess">Módulos JavaScript</strong><small data-t="redeFlowRules">Roteamento · templates · eventos</small></div>
+    <div class="project-flow-arrow" aria-hidden="true">↓</div>
+    <div class="project-flow-row"><span data-t="redeFlowOutput">Interface web</span><span data-t="redeFlowStorage">Interesses locais</span></div>
+  </div>
+  <p class="project-visual-note" data-t="redeDiagramNote">Fluxo conceitual da aplicação.</p>
+</aside>
+</section>
+<section class="section project-detail-footer">
+  <a class="secondary" href="{{ '/projects.html' | relative_url }}" data-t="backProjects">← Todos os projetos</a>
+  <a class="project-next" href="{{ '/projects/central-fiscal.html' | relative_url }}"><span data-t="previousProject">Outro projeto</span><strong>Central Fiscal ↗</strong></a>
+</section>

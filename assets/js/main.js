@@ -56,7 +56,9 @@ document.addEventListener('keydown', event => { if (event.key === 'Escape' && na
 matchMedia('(min-width: 1001px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
 nav.querySelectorAll('a').forEach(link => {
   const page = document.body.dataset.page;
-  if (link.getAttribute('href') === (page === 'home' ? 'index' : page) + '.html') link.setAttribute('aria-current', 'page');
+  const projectDetail = ['central-fiscal', 'rede-solidaria'].includes(page);
+  if (link.dataset.nav === page) link.setAttribute('aria-current', 'page');
+  else if (projectDetail && link.dataset.nav === 'projects') link.setAttribute('aria-current', 'true');
   link.addEventListener('click', closeMenu);
 });
 select('#top').addEventListener('click', () => window.scrollTo({top:0, behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}));

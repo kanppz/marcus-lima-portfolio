@@ -9,7 +9,9 @@ Personal website focused on IT operations, infrastructure and application suppor
 - `expertise.html`: technical expertise and troubleshooting method
 - `career.html`: professional timeline and education
 - `cases.html`: anonymized technical case studies, including outcomes and limitations
-- `projects.html`: selected software projects and their technical context
+- `projects.html`: compact project gallery
+- `projects/central-fiscal.html`: fiscal automation project detail
+- `projects/rede-solidaria.html`: academic web application detail
 - `contact.html`: professional links
 
 ## Visual identity
@@ -28,7 +30,7 @@ Mineral Blue uses midnight navy, muted blue accents and porcelain light surfaces
 - `motion.css`: animation, reduced motion and print styles
 - `career.css`: timeline and career cards
 - `portfolio.css`: professional pillars, case studies and responsive explorer
-- `projects.css`: featured project cards and conceptual diagrams
+- `projects.css`: project gallery, detail pages and conceptual diagrams
 
 ## Scripts
 
@@ -51,8 +53,8 @@ GitHub Pages serves `main` from the repository root.
 
 ## Review checklist
 
-Check all seven pages in both languages and themes, mobile navigation, persistent preferences, keyboard focus, reduced motion, illustration sizing and sharing.
+Check all nine pages in both languages and themes, mobile navigation, persistent preferences, keyboard focus, reduced motion, illustration sizing and sharing.
 
 ## Roadmap
 
-Expand professional history with confirmed details, add approved résumé files, and expand project demonstrations using approved, synthetic data..
+Expand professional history with confirmed details, add approved résumé files, and expand project demonstrations using approved, synthetic data.

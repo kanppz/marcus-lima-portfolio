@@ -224,4 +224,6 @@ content.en.titles.cases = 'Case studies';
 for (const language of ['pt', 'en']) {
   Object.assign(content[language], projectContent[language]);
   content[language].titles.projects = projectContent[language].navProjects;
+  content[language].titles['central-fiscal'] = 'Central Fiscal';
+  content[language].titles['rede-solidaria'] = 'Rede Solidária';
 }

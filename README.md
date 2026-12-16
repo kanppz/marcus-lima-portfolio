@@ -1,31 +1,27 @@
 # Marcus Lima — Portfolio
 
-Personal website focused on IT operations, infrastructure and application support.
+Personal website about IT operations, infrastructure and application support.
 
-## Development
+## Pages
 
-Serve the repository root with a local HTTP server:
+- `index.html` — introduction and overview
+- `about.html` — professional profile and working principles
+- `expertise.html` — filterable technical expertise and troubleshooting method
+- `contact.html` — professional links and portfolio sharing
 
-```sh
-python -m http.server 8000
-```
+## Architecture
 
-Open `http://localhost:8000`.
+- `assets/css/main.css` — shared design system, responsive layout, themes and motion
+- `assets/js/content.js` — Portuguese and English copy
+- `assets/js/main.js` — UI behavior, preferences and content rendering
+- `assets/images/mark.svg` — site mark
 
-## Structure
-
-- `index.html`: semantic page structure.
-- `assets/css/main.css`: visual identity, responsive layout and accessibility styles.
-- `assets/js/content.js`: Portuguese and English content.
-- `assets/js/main.js`: language preference and content rendering.
+No build step or JavaScript framework is required. Serve locally with `python -m http.server 8000` and open `http://localhost:8000`.
 
 ## Deployment
 
-In GitHub repository settings, open Pages, select Deploy from a branch, then select `main` and `/ (root)`.
+GitHub Pages serves `main` from `/ (root)`.
 
-## Next steps
+## Roadmap
 
-- Confirm professional experience, dates and education.
-- Add the approved résumé files and download links.
-- Add project case studies and demonstrations when ready.
-- Verify desktop/mobile rendering and accessibility before announcing the site.
+Confirm employment history and education, add approved résumé files, validate browser rendering and accessibility, and introduce personal project demos once ready.

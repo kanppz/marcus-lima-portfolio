@@ -1,0 +1,11 @@
+.timeline { list-style: none; padding: 0 0 0 24px; margin: 32px 0 0; border-left: 1px solid var(--line); display: grid; gap: 24px; }
+.timeline > li { position: relative; min-width: 0; }
+.timeline > li::before { content: ""; position: absolute; left: -31px; top: 28px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); border: 2px solid var(--bg); }
+.career-card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: clamp(18px, 4vw, 36px); }
+.career-card h3 { font-size: clamp(1.3rem, 3vw, 2rem); line-height: 1.2; margin: 10px 0; }
+.career-card .organization { font-weight: 600; color: var(--accent); }
+.career-card details { border-top: 1px solid var(--line); padding-top: 12px; }
+.career-card summary { cursor: pointer; color: var(--accent); min-height: 44px; padding-block: 10px; }
+.career-card ul { padding-inline-start: 20px; color: var(--muted); }
+.career-card li + li { margin-top: 8px; }
+@media (max-width: 420px) { .timeline { padding-left: 16px; } .timeline > li::before { left: -23px; } }

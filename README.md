@@ -9,6 +9,10 @@ Personal website focused on IT operations, infrastructure and application suppor
 - `expertise.html`: technical expertise and troubleshooting method
 - `contact.html`: professional links
 
+## Visual identity
+
+Mineral Blue uses midnight navy, muted blue accents and porcelain light surfaces. Both themes share semantic color tokens. Cross-document transitions are progressive enhancements in supporting browsers.
+
 ## Styles
 
 `assets/css/main.css` imports six focused modules:
@@ -24,7 +28,8 @@ Personal website focused on IT operations, infrastructure and application suppor
 
 - `preferences.js`: early theme and language initialization
 - `content.js`: bilingual copy and page metadata
-- `main.js`: interaction and rendering
+- `components.js`: reusable skill cards, filters and structured content rendering
+- `main.js`: interaction and application initialization
 
 Pages use semantic static HTML and shared assets. No build step is required.
 

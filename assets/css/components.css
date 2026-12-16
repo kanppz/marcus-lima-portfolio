@@ -1,0 +1,35 @@
+button, .primary, .secondary {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; padding: 10px 16px; border: 1px solid var(--line);
+  border-radius: 6px; background: transparent; color: var(--fg);
+  font-size: .9rem; font-weight: 600; text-align: center;
+  transition: background .2s, border-color .2s;
+}
+button:hover, .secondary:hover { background: var(--hover); border-color: var(--accent); }
+.controls button, .menu { min-width: 44px; padding: 8px; }
+.primary, .filters button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.primary:hover { opacity: .9; }
+.actions, .filters { display: flex; flex-wrap: wrap; gap: 10px; }
+.actions { margin-top: 30px; }
+.index, .eyebrow { font: 500 .75rem/1.5 ui-monospace, monospace; letter-spacing: .06em; color: var(--muted); }
+.eyebrow { display: flex; align-items: center; gap: 10px; }
+.dot { width: 8px; height: 8px; flex: 0 0 8px; background: var(--accent); border-radius: 50%; }
+.lead { font-size: clamp(1.5rem, 3.2vw, 2.4rem); color: var(--muted); white-space: pre-line; }
+.intro, .muted { color: var(--muted); }
+.intro { max-width: 60ch; font-size: 1.1rem; }
+.statement { font-size: clamp(1.15rem, 2.4vw, 1.75rem); line-height: 1.5; letter-spacing: -.02em; }
+.skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 28px; }
+.skill, .contact-card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: clamp(20px, 3vw, 30px); transition: border-color .2s, background .2s; }
+.skill:hover, .contact-card:hover { border-color: var(--accent); }
+.skill h3 { font-size: 1.35rem; margin: 14px 0 8px; letter-spacing: -.03em; }
+.skill p, .contact-card p, .stack p { color: var(--muted); margin-bottom: 0; }
+.skill .index, .arrow-link { color: var(--accent); }
+.skill details { margin-top: 16px; }
+.skill summary { cursor: pointer; color: var(--accent); font-size: .9rem; min-height: 44px; padding-block: 10px; }
+.skill details p { font-size: .9rem; }
+.arrow-link { display: inline-block; margin-top: 24px; border-bottom: 1px solid currentColor; }
+.stack { display: grid; gap: 12px; }
+.stack article { border-top: 1px solid var(--line); padding-block: 18px; }
+.stack h3 { margin: 0 0 6px; }
+@media (max-width: 700px) { .skills { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 420px) { .actions > a { width: 100%; } }

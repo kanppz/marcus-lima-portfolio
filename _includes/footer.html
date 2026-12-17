@@ -1,5 +1,17 @@
 <footer class="shell footer">
       <span>© 2026 Marcus Lima</span>
       <a href="https://github.com/kanppz/marcus-lima-portfolio" target="_blank" rel="noopener" data-t="source">Código-fonte ↗</a>
+      {% if site.ga4_id and site.ga4_id != "" %}
+      <div hidden data-ga-id="{{ site.ga4_id | escape }}">
+        <button type="button" aria-controls="privacy"></button>
+        <aside id="privacy" hidden aria-labelledby="privacy-question">
+          <p id="privacy-question"></p>
+          <button type="button" data-no></button>
+          <button type="button" data-yes></button>
+        </aside>
+      </div>
+      <link rel="stylesheet" href="{{ '/assets/css/privacy.css' | relative_url }}">
+      <script type="module" src="{{ '/assets/js/analytics.js' | relative_url }}"></script>
+      {% endif %}
       <button id="top" type="button" data-t="backTop">Voltar ao topo ↑</button>
     </footer>

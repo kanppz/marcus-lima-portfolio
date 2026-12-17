@@ -4,3 +4,6 @@ baseurl: /marcus-lima-portfolio
 markdown: kramdown
 exclude:
   - README.md
+
+# Google Analytics 4. Empty disables the entire integration.
+ga4_id: ""

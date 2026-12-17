@@ -6,4 +6,4 @@ exclude:
   - README.md
 
 # Google Analytics 4. Empty disables the entire integration.
-ga4_id: ""
+ga4_id: "G-BYXYYWQR83"
